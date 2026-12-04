@@ -7,6 +7,15 @@ nav{
     display: flex;
     grap: 25px;
 }
+nav a{
+    text-decoration: none;
+}
+header{
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
 body {
     font-family: system-ui, -apple-system, sans-serif;
     background-color: #0f172a;
